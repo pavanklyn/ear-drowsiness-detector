@@ -1,0 +1,7 @@
+﻿shape_predictor_68_face_landmarks.dat
+face_landmarker.task
+*.bz2
+*.dat
+__pycache__/
+*.pyc
+sounds/*.wav
